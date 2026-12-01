@@ -92,7 +92,7 @@ export const PROJECTS = [
     images: [
       { src: asset('/images/cardnews_tmt_1.webp?v=20261202'), w: 1080, h: 1350, label: '토핑 밸런스가 중요한 이유' },
       { src: asset('/images/cardnews_tmt_2.webp?v=20261202'), w: 1080, h: 1350, label: '토핑 많은 피자는 왜 빨리 물릴까?' },
-      { src: asset('/images/cardnews_tmt_3.webp?v=20261202b'), w: 1080, h: 1350, label: '피자는 균형이 중요해요' },
+      { src: asset('/images/cardnews_tmt_3.webp?v=20261202c'), w: 1080, h: 1350, label: '피자는 균형이 중요해요' },
     ],
   },
   {
