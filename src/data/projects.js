@@ -177,19 +177,19 @@ export const PROJECTS = [
     description:
       '산지 직송 샤인머스캣 판매를 위한 상품 상세페이지입니다. 후숙·보관·알탈락까지 미리 안내해 처음 사는 고객도 믿고 주문할 수 있도록 설계했습니다.',
     tags: ['Detail Page', 'Fresh', 'Trustworthy'],
-    thumb: { src: asset('/images/thumb_hani.webp'), w: 860, h: 1322 },
-    cover: asset('/images/thumb_hani.webp'),
+    thumb: { src: asset('/images/thumb_hani.webp?v=20261202'), w: 860, h: 1322 },
+    cover: asset('/images/thumb_hani.webp?v=20261202'),
     thumbFit: 'contain',
     tone: '#e9dfd7',
     /* 데스크톱: 한 장 전체를 넓게(클릭 시 원본) · 모바일(lg 미만): 구역별로 잘라 글씨가 읽히게 */
     wide: true,
-    images: [{ src: asset('/images/detail_hani.webp'), w: 1600, h: 14661, label: '작업 내용' }],
+    images: [{ src: asset('/images/detail_hani.webp?v=20261202'), w: 1600, h: 14661, label: '작업 내용' }],
     mobileImages: [
-      { src: asset('/images/hani_m_concept.webp'), w: 1200, h: 1368, label: '컨셉' },
-      { src: asset('/images/hani_m_mockup.webp'), w: 960, h: 990, label: '목업' },
-      { src: asset('/images/hani_m_page1.webp'), w: 1200, h: 4069, label: '상세페이지 1' },
-      { src: asset('/images/hani_m_page2.webp'), w: 1200, h: 3333, label: '상세페이지 2' },
-      { src: asset('/images/hani_m_page3.webp'), w: 1200, h: 2800, label: '상세페이지 3' },
+      { src: asset('/images/hani_m_concept.webp?v=20261202'), w: 1200, h: 1368, label: '컨셉' },
+      { src: asset('/images/hani_m_mockup.webp?v=20261202'), w: 960, h: 990, label: '목업' },
+      { src: asset('/images/hani_m_page1.webp?v=20261202'), w: 1200, h: 4069, label: '상세페이지 1' },
+      { src: asset('/images/hani_m_page2.webp?v=20261202'), w: 1200, h: 3333, label: '상세페이지 2' },
+      { src: asset('/images/hani_m_page3.webp?v=20261202'), w: 1200, h: 2800, label: '상세페이지 3' },
     ],
   },
   {
@@ -202,15 +202,15 @@ export const PROJECTS = [
     description:
       '쫀득한 수리취 떡 속에 진한 초코가 가득 찬 단면을 크게 보여줘서 맛을 바로 떠올릴 수 있게 했습니다. 상품명, 구성, 할인가, 행사 기간을 위에서 아래로 차례대로 배치해 한눈에 구매 정보를 파악할 수 있도록 구성했습니다.',
     tags: ['Banner', 'Promotion', 'E-commerce'],
-    thumb: { src: asset('/images/banner_suchuri_1.svg'), w: 875, h: 450 },
-    cover: asset('/images/banner_suchuri_1.svg'),
+    thumb: { src: asset('/images/banner_suchuri_1.svg?v=20261202'), w: 875, h: 450 },
+    cover: asset('/images/banner_suchuri_1.svg?v=20261202'),
     thumbFit: 'contain',
     tone: '#E8EEDC',
     /* 배너끼리 간격 띄우기 */
     gap: true,
     images: [
-      { src: asset('/images/banner_suchuri_1.svg'), w: 875, h: 450, label: '배너 A' },
-      { src: asset('/images/banner_suchuri_2.svg'), w: 875, h: 450, label: '배너 B' },
+      { src: asset('/images/banner_suchuri_1.svg?v=20261202'), w: 875, h: 450, label: '배너 A' },
+      { src: asset('/images/banner_suchuri_2.svg?v=20261202'), w: 875, h: 450, label: '배너 B' },
     ],
   },
   {
