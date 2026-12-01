@@ -78,6 +78,24 @@ export const PROJECTS = [
     ],
   },
   {
+    slug: 'tmt-cardnews',
+    title: '티엠티피자 카드뉴스',
+    titleEn: 'TMT PIZZA',
+    category: 'CARDNEWS',
+    badge: '자체제작',
+    tags: ['Card News', 'Food', 'Brand'],
+    thumb: { src: asset('/images/cardnews_tmt_1.webp'), w: 1080, h: 1350 },
+    cover: asset('/images/cardnews_tmt_1.webp'),
+    thumbFit: 'contain',
+    tone: '#eceeef',
+    layout: 'grid',
+    images: [
+      { src: asset('/images/cardnews_tmt_1.webp'), w: 1080, h: 1350, label: '토핑 밸런스가 중요한 이유' },
+      { src: asset('/images/cardnews_tmt_2.webp'), w: 1080, h: 1350, label: '토핑 많은 피자는 왜 빨리 물릴까?' },
+      { src: asset('/images/cardnews_tmt_3.webp'), w: 1080, h: 1350, label: '피자는 균형이 중요해요' },
+    ],
+  },
+  {
     slug: 'paris-croissant',
     title: '파리크라상',
     titleEn: 'PARIS CROISSANT',
@@ -176,22 +194,23 @@ export const PROJECTS = [
   },
   {
     slug: 'suchuri-banner',
-    title: '수취리 초코 찹쌀떡 프로모션 배너',
+    title: '수리취 초코 찹쌀떡 프로모션 배너',
     titleEn: 'SUCHURI CHOCO BANNER',
     category: 'BANNER',
     badge: '자체제작',
     subtitle: '상세페이지 상단에 들어가는 할인 행사 배너',
     description:
-      '쫀득한 수취리 떡 속에 진한 초코가 가득 찬 단면을 크게 보여줘서 맛을 바로 떠올릴 수 있게 했습니다. 상품명, 구성, 할인가, 행사 기간을 위에서 아래로 차례대로 배치해 한눈에 구매 정보를 파악할 수 있도록 구성했습니다.',
+      '쫀득한 수리취 떡 속에 진한 초코가 가득 찬 단면을 크게 보여줘서 맛을 바로 떠올릴 수 있게 했습니다. 상품명, 구성, 할인가, 행사 기간을 위에서 아래로 차례대로 배치해 한눈에 구매 정보를 파악할 수 있도록 구성했습니다.',
     tags: ['Banner', 'Promotion', 'E-commerce'],
-    /* 썸네일·홈 커버: 배너 두 장을 겹쳐 놓은 전용 합성 이미지 */
-    thumb: { src: asset('/images/thumb_suchuri.webp'), w: 1920, h: 1440 },
-    cover: asset('/images/cover_suchuri.webp'),
+    thumb: { src: asset('/images/banner_suchuri_1.svg'), w: 875, h: 450 },
+    cover: asset('/images/banner_suchuri_1.svg'),
+    thumbFit: 'contain',
+    tone: '#E8EEDC',
     /* 배너끼리 간격 띄우기 */
     gap: true,
     images: [
-      { src: asset('/images/banner_suchuri_1.webp'), w: 1750, h: 900, label: '배너 A' },
-      { src: asset('/images/banner_suchuri_2.webp'), w: 1750, h: 900, label: '배너 B' },
+      { src: asset('/images/banner_suchuri_1.svg'), w: 875, h: 450, label: '배너 A' },
+      { src: asset('/images/banner_suchuri_2.svg'), w: 875, h: 450, label: '배너 B' },
     ],
   },
   {
